@@ -206,7 +206,7 @@ body.cerrada{overflow:hidden}
       <svg class="esq" style="bottom:-16px;left:-8px" viewBox="0 0 64 64"><use href="#i-muneco"/></svg><svg class="esq" style="bottom:-16px;right:-8px" viewBox="0 0 64 64"><use href="#i-campana"/></svg>
       <p class="cursiva" style="color:#a30d18;text-shadow:none">Ven a celebrar con nosotros</p>
       <p><svg class="ic dato-ic" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-calendario"/></svg><small>Fecha</small><span class="grande fecha-grande">Domingo 20 de diciembre de 2026</span></p>
-      <p><svg class="ic dato-ic" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-reloj"/></svg><small>Hora</small><span class="grande">3:00 p. m.</span></p>
+      <p><svg class="ic dato-ic" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-reloj"/></svg><small>Hora</small><span class="grande">11:30 a. m.</span></p>
       <p><svg class="ic dato-ic" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-pin"/></svg><small>Lugar</small><span class="grande">Casa de Huachipa</span></p>
       <div class="cuenta" id="cuenta"><small id="cd-et">Faltan</small><div class="cajas" id="cd-cajas"><div><b id="cd-d">0</b><span>días</span></div><div><b id="cd-h">0</b><span>horas</span></div><div><b id="cd-m">0</b><span>min</span></div><div class="seg"><b id="cd-s">0</b><span>seg</span></div></div></div>
       <p class="aviso">¡Llega puntual para no perderte el show navideño!</p>
@@ -247,8 +247,8 @@ $('bienvenida').addEventListener('click',()=>{abierta=true;cancion.play().catch(
 document.addEventListener('click',()=>{if(abierta&&cancion.paused)cancion.play().catch(()=>{})});
 document.addEventListener('visibilitychange',()=>{if(!abierta)return;document.hidden?cancion.pause():cancion.play().catch(()=>{})});
 
-/* Cuenta regresiva: domingo 20 de diciembre de 2026, 3:00 p. m. (hora de Lima, UTC-5) */
-const meta=new Date('2026-12-20T15:00:00-05:00').getTime();
+/* Cuenta regresiva: domingo 20 de diciembre de 2026, 11:30 a. m. (hora de Lima, UTC-5) */
+const meta=new Date('2026-12-20T11:30:00-05:00').getTime();
 function cuenta(){
   const t=meta-Date.now(),et=$('cd-et'),cj=$('cd-cajas');
   if(t<=0){
